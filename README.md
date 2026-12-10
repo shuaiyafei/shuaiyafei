@@ -45,12 +45,12 @@ I contribute by tracing bugs, tightening types, and making everyday tools a litt
 
 | Project | Contribution | Merged |
 | :-- | :-- | :-- |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | [#12665 · fix(webui): inherit metric filter logic](https://github.com/promptfoo/promptfoo/pull/12665) | 2026-12-10 |
 | [getmaxun/maxun](https://github.com/getmaxun/maxun) | [#1324 · fix(markdown): preserve code during prose cleanup](https://github.com/getmaxun/maxun/pull/1324) | 2026-12-07 |
 | [getmaxun/maxun](https://github.com/getmaxun/maxun) | [#1319 · fix(summary): preserve intraword underscores](https://github.com/getmaxun/maxun/pull/1319) | 2026-12-07 |
 | [PostHog/posthog-python](https://github.com/PostHog/posthog-python) | [#1348 · fix(flags): contain remote config keys within their URL segment](https://github.com/PostHog/posthog-python/pull/1348) | 2026-12-04 |
 | [PostHog/posthog-js](https://github.com/PostHog/posthog-js) | [#6041 · fix(node): respect http-errors statuses in the NestJS interceptor](https://github.com/PostHog/posthog-js/pull/6041) | 2026-12-04 |
 | [PostHog/posthog-go](https://github.com/PostHog/posthog-go) | [#495 · fix(slog): preserve structured attributes on captured exceptions](https://github.com/PostHog/posthog-go/pull/495) | 2026-12-02 |
-| [PostHog/posthog-python](https://github.com/PostHog/posthog-python) | [#1336 · test: avoid macOS proxy discovery in forked metrics tests](https://github.com/PostHog/posthog-python/pull/1336) | 2026-12-02 |
 
 <sub>Public upstream contributions · Dates in UTC+8 · Updated daily · <a href="https://github.com/pulls?q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3Ashuaiyafei%20-user%3Ashuaiyafei">View all merged PRs ↗</a></sub>
 <!-- MERGED-PRS:END -->
